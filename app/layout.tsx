@@ -9,10 +9,6 @@ export const metadata: Metadata = {
   description: 'Digital library management platform',
 };
 
-function MyApp({ Component, pageProps }) {
-  return <Component {...pageProps} />;
-}
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
